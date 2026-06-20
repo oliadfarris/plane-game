@@ -9,10 +9,10 @@ let package = Package(
     targets: [
         .executableTarget(
             name: "PlaneGame",
-            path: "Sources/PlaneGame"
-            // When the first PNG lands in ../../Resources, move art into
-            // Sources/PlaneGame/Resources and add:
-            //   resources: [.process("Resources")]
+            path: "Sources/PlaneGame",
+            // Sound effects (and later, PNG art) live in Sources/PlaneGame/Resources
+            // and are reached at runtime through Bundle.module.
+            resources: [.process("Resources")]
         )
     ]
 )
